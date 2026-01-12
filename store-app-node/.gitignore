@@ -1,0 +1,66 @@
+# compiled output
+node_modules
+dist
+documentation
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/coverage-e2e
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Prisma
+/generated/prisma
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+docker-data/
+docker/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+
+# Miscellaneous
+tmp/
+temp/
+*.swp
+*.swo
+node_repl_history
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+npm-debug.log
+debug.log
+output.log

@@ -1,0 +1,33 @@
+services:
+  # store-app-node:
+  #   build:
+  #     context: .
+  #     dockerfile: ./docker/nodejs/Dockerfile
+  #     target: development
+  #   container_name: store-app-node
+  #   environment:
+  #     - NODE_ENV=development
+  #     - DATABASE_URL="sqlserver://db:1433;database=store-db;user=sa;password={YourStrong!Passw0rd};encrypt=true;trustServerCertificate=true"
+  #   volumes:
+  #     - .:/app
+  #   networks:
+  #     - internal_network
+  #   ports:
+  #     - 3000:3000
+  #   depends_on:
+  #     - db
+
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    restart: unless-stopped
+    environment:
+      - MSSQL_SA_PASSWORD=YourStrong!Passw0rd
+      - ACCEPT_EULA=Y
+    ports:
+      - '1433:1433'
+    networks:
+      - internal_network
+
+networks:
+  internal_network:
+    driver: bridge
