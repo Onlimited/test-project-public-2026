@@ -48,10 +48,6 @@ docker/
 # TypeScript
 *.tsbuildinfo
 
-# Environment variables
-.env
-.env.*
-
 # Miscellaneous
 tmp/
 temp/
